@@ -5,7 +5,7 @@ There is no charge for individual developers, [and free licenses can be obtained
 
 For commercial use, please purchase a genuine enterprise license.
 
-# Commercial License Classification
+# License Classification
 For commercial purposes, you can choose between Enterprise Edition and Professional Edition. These two licensing modes provide exactly the same functions, but the difference lies in the performance. The following is an introduction to their principles:
 * Professional version: CEF renders the web page to the graphics card, the graphics card synchronizes the data to the physical memory, and UE loads it from the physical memory into the texture.
 * Enterprise version: CEF renders the web page to the graphics card, and UE loads data directly from the graphics card into the texture.
