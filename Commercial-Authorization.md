@@ -32,7 +32,7 @@ From their principles, we can conclude that the enterprise version reduces physi
 # License Usage
 1. Change the commercial license file name to webview_dev.dat
 2. Place the authorization file in the authorization directory
-> * On Windows, put it in the %AppData% directory (C:\Users\[username]\AppData\Roaming)
+> * On Windows, put it in the %AppData% directory (C:\Users\[user]\AppData\Roaming)
 > * On Linux, put it in the $HOME/.local directory
 
 
